@@ -1,1 +1,500 @@
-{}
+{
+  "bili_st_4": {
+    "items": [
+      "bili_42073_更新至第657话",
+      "bili_41187_更新至第311话",
+      "bili_96881_更新至第84话 (VIP)",
+      "bili_39308_更新至第1555话",
+      "bili_119021_更新至第2话",
+      "bili_263198_全20话 (VIP)",
+      "bili_40551_更新至第281话 (VIP)",
+      "bili_34149_更新至第1113话",
+      "bili_105250_更新至第34话 (VIP)",
+      "bili_45969_更新至第112话",
+      "bili_28747_更新至第203话",
+      "bili_1733_最新更新",
+      "bili_236299_更新至第17话 (VIP)",
+      "bili_361387_全2话",
+      "bili_26015_更新至第89话",
+      "bili_119017_全34话",
+      "bili_109668_更新至第17话 (VIP)",
+      "bili_43888_更新至第193话 (VIP)",
+      "bili_298004_更新至第14话 (VIP)",
+      "bili_283583_全17话 (VIP)"
+    ],
+    "map": {
+      "1733": {
+        "episode": "最新更新",
+        "epNum": 0,
+        "isCompleted": true,
+        "rank": 11,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "26015": {
+        "episode": "更新至第89话",
+        "epNum": 89,
+        "isCompleted": false,
+        "rank": 14,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "28747": {
+        "episode": "更新至第203话",
+        "epNum": 203,
+        "isCompleted": false,
+        "rank": 10,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "34149": {
+        "episode": "更新至第1113话",
+        "epNum": 1113,
+        "isCompleted": false,
+        "rank": 7,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "39308": {
+        "episode": "更新至第1555话",
+        "epNum": 1555,
+        "isCompleted": false,
+        "rank": 3,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "40551": {
+        "episode": "更新至第281话 (VIP)",
+        "epNum": 281,
+        "isCompleted": false,
+        "rank": 6,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "41187": {
+        "episode": "更新至第311话",
+        "epNum": 311,
+        "isCompleted": false,
+        "rank": 1,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "42073": {
+        "episode": "更新至第657话",
+        "epNum": 657,
+        "isCompleted": false,
+        "rank": 0,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "43888": {
+        "episode": "更新至第193话 (VIP)",
+        "epNum": 193,
+        "isCompleted": false,
+        "rank": 17,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "45969": {
+        "episode": "更新至第112话",
+        "epNum": 112,
+        "isCompleted": false,
+        "rank": 9,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "96881": {
+        "episode": "更新至第84话 (VIP)",
+        "epNum": 84,
+        "isCompleted": false,
+        "rank": 2,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "105250": {
+        "episode": "更新至第34话 (VIP)",
+        "epNum": 34,
+        "isCompleted": false,
+        "rank": 8,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "109668": {
+        "episode": "更新至第17话 (VIP)",
+        "epNum": 17,
+        "isCompleted": false,
+        "rank": 16,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "119017": {
+        "episode": "全34话",
+        "epNum": 34,
+        "isCompleted": true,
+        "rank": 15,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "119021": {
+        "episode": "更新至第2话",
+        "epNum": 2,
+        "isCompleted": false,
+        "rank": 4,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "236299": {
+        "episode": "更新至第17话 (VIP)",
+        "epNum": 17,
+        "isCompleted": false,
+        "rank": 12,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "263198": {
+        "episode": "全20话 (VIP)",
+        "epNum": 20,
+        "isCompleted": true,
+        "rank": 5,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "283583": {
+        "episode": "全17话 (VIP)",
+        "epNum": 17,
+        "isCompleted": true,
+        "rank": 19,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "298004": {
+        "episode": "更新至第14话 (VIP)",
+        "epNum": 14,
+        "isCompleted": false,
+        "rank": 18,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "361387": {
+        "episode": "全2话",
+        "epNum": 2,
+        "isCompleted": true,
+        "rank": 13,
+        "updated": "2026-12-11T18:21:07.368Z"
+      }
+    }
+  },
+  "bili_st_5": {
+    "items": [
+      "bili_340569_全40集 (VIP)",
+      "bili_336559_全27集 (VIP)",
+      "bili_333827_全40集 (VIP)",
+      "bili_43556_全25集 (VIP)",
+      "bili_43557_全30集 (VIP)",
+      "bili_329972_全28集 (VIP)",
+      "bili_323719_全28集 (VIP)",
+      "bili_316933_全38集 (VIP)",
+      "bili_333984_全40集 (VIP)",
+      "bili_324535_全40集 (VIP)",
+      "bili_332916_全33集 (VIP)",
+      "bili_329290_全50集 (VIP)",
+      "bili_324626_全68集 (VIP)",
+      "bili_330414_全25集 (VIP)",
+      "bili_330439_全6集 (VIP)",
+      "bili_332806_全32集 (VIP)",
+      "bili_333792_全36集 (VIP)",
+      "bili_23778_全43集 (VIP)",
+      "bili_21552_全35集 (VIP)",
+      "bili_42202_全122集 (VIP)"
+    ],
+    "map": {
+      "21552": {
+        "episode": "全35集 (VIP)",
+        "epNum": 35,
+        "isCompleted": true,
+        "rank": 18,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "23778": {
+        "episode": "全43集 (VIP)",
+        "epNum": 43,
+        "isCompleted": true,
+        "rank": 17,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "42202": {
+        "episode": "全122集 (VIP)",
+        "epNum": 122,
+        "isCompleted": true,
+        "rank": 19,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "43556": {
+        "episode": "全25集 (VIP)",
+        "epNum": 25,
+        "isCompleted": true,
+        "rank": 3,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "43557": {
+        "episode": "全30集 (VIP)",
+        "epNum": 30,
+        "isCompleted": true,
+        "rank": 4,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "316933": {
+        "episode": "全38集 (VIP)",
+        "epNum": 38,
+        "isCompleted": true,
+        "rank": 7,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "323719": {
+        "episode": "全28集 (VIP)",
+        "epNum": 28,
+        "isCompleted": true,
+        "rank": 6,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "324535": {
+        "episode": "全40集 (VIP)",
+        "epNum": 40,
+        "isCompleted": true,
+        "rank": 9,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "324626": {
+        "episode": "全68集 (VIP)",
+        "epNum": 68,
+        "isCompleted": true,
+        "rank": 12,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "329290": {
+        "episode": "全50集 (VIP)",
+        "epNum": 50,
+        "isCompleted": true,
+        "rank": 11,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "329972": {
+        "episode": "全28集 (VIP)",
+        "epNum": 28,
+        "isCompleted": true,
+        "rank": 5,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "330414": {
+        "episode": "全25集 (VIP)",
+        "epNum": 25,
+        "isCompleted": true,
+        "rank": 13,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "330439": {
+        "episode": "全6集 (VIP)",
+        "epNum": 6,
+        "isCompleted": true,
+        "rank": 14,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "332806": {
+        "episode": "全32集 (VIP)",
+        "epNum": 32,
+        "isCompleted": true,
+        "rank": 15,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "332916": {
+        "episode": "全33集 (VIP)",
+        "epNum": 33,
+        "isCompleted": true,
+        "rank": 10,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "333792": {
+        "episode": "全36集 (VIP)",
+        "epNum": 36,
+        "isCompleted": true,
+        "rank": 16,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "333827": {
+        "episode": "全40集 (VIP)",
+        "epNum": 40,
+        "isCompleted": true,
+        "rank": 2,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "333984": {
+        "episode": "全40集 (VIP)",
+        "epNum": 40,
+        "isCompleted": true,
+        "rank": 8,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "336559": {
+        "episode": "全27集 (VIP)",
+        "epNum": 27,
+        "isCompleted": true,
+        "rank": 1,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "340569": {
+        "episode": "全40集 (VIP)",
+        "epNum": 40,
+        "isCompleted": true,
+        "rank": 0,
+        "updated": "2026-12-11T18:21:07.368Z"
+      }
+    }
+  },
+  "bili_st_2": {
+    "items": [
+      "bili_211813_VIP Full Movie (正片)",
+      "bili_307954_VIP Full Movie (正片)",
+      "bili_2533_VIP Full Movie (正片)",
+      "bili_259092_VIP Full Movie (正片)",
+      "bili_143897_VIP Full Movie (正片)",
+      "bili_235551_VIP Full Movie (正片)",
+      "bili_233936_VIP Full Movie (正片)",
+      "bili_113381_Full Movie (正片)",
+      "bili_110089_Full Movie (正片)",
+      "bili_109726_Full Movie (正片)",
+      "bili_106969_Full Movie (正片)",
+      "bili_74400_Full Movie (正片)",
+      "bili_48007_Full Movie (正片)",
+      "bili_47938_Full Movie (正片)",
+      "bili_47929_Full Movie (正片)",
+      "bili_46237_Full Movie (正片)",
+      "bili_43024_Full Movie (正片)",
+      "bili_45438_Full Movie (正片)",
+      "bili_45672_Full Movie (正片)",
+      "bili_45383_Full Movie (正片)"
+    ],
+    "map": {
+      "2533": {
+        "episode": "VIP Full Movie (正片)",
+        "epNum": 0,
+        "isCompleted": true,
+        "rank": 2,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "43024": {
+        "episode": "Full Movie (正片)",
+        "epNum": 0,
+        "isCompleted": true,
+        "rank": 16,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "45383": {
+        "episode": "Full Movie (正片)",
+        "epNum": 0,
+        "isCompleted": true,
+        "rank": 19,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "45438": {
+        "episode": "Full Movie (正片)",
+        "epNum": 0,
+        "isCompleted": true,
+        "rank": 17,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "45672": {
+        "episode": "Full Movie (正片)",
+        "epNum": 0,
+        "isCompleted": true,
+        "rank": 18,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "46237": {
+        "episode": "Full Movie (正片)",
+        "epNum": 0,
+        "isCompleted": true,
+        "rank": 15,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "47929": {
+        "episode": "Full Movie (正片)",
+        "epNum": 0,
+        "isCompleted": true,
+        "rank": 14,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "47938": {
+        "episode": "Full Movie (正片)",
+        "epNum": 0,
+        "isCompleted": true,
+        "rank": 13,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "48007": {
+        "episode": "Full Movie (正片)",
+        "epNum": 0,
+        "isCompleted": true,
+        "rank": 12,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "74400": {
+        "episode": "Full Movie (正片)",
+        "epNum": 0,
+        "isCompleted": true,
+        "rank": 11,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "106969": {
+        "episode": "Full Movie (正片)",
+        "epNum": 0,
+        "isCompleted": true,
+        "rank": 10,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "109726": {
+        "episode": "Full Movie (正片)",
+        "epNum": 0,
+        "isCompleted": true,
+        "rank": 9,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "110089": {
+        "episode": "Full Movie (正片)",
+        "epNum": 0,
+        "isCompleted": true,
+        "rank": 8,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "113381": {
+        "episode": "Full Movie (正片)",
+        "epNum": 0,
+        "isCompleted": true,
+        "rank": 7,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "143897": {
+        "episode": "VIP Full Movie (正片)",
+        "epNum": 0,
+        "isCompleted": true,
+        "rank": 4,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "211813": {
+        "episode": "VIP Full Movie (正片)",
+        "epNum": 0,
+        "isCompleted": true,
+        "rank": 0,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "233936": {
+        "episode": "VIP Full Movie (正片)",
+        "epNum": 0,
+        "isCompleted": true,
+        "rank": 6,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "235551": {
+        "episode": "VIP Full Movie (正片)",
+        "epNum": 0,
+        "isCompleted": true,
+        "rank": 5,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "259092": {
+        "episode": "VIP Full Movie (正片)",
+        "epNum": 0,
+        "isCompleted": true,
+        "rank": 3,
+        "updated": "2026-12-11T18:21:07.368Z"
+      },
+      "307954": {
+        "episode": "VIP Full Movie (正片)",
+        "epNum": 0,
+        "isCompleted": true,
+        "rank": 1,
+        "updated": "2026-12-11T18:21:07.368Z"
+      }
+    }
+  }
+}
