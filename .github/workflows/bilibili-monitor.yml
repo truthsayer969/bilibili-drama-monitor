@@ -10,6 +10,10 @@ on:
         description: "Ignore PC Desktop App pause status"
         required: false
         default: "true"
+      send_test:
+        description: "Send 1 live Bilibili test alert to Telegram (true/false)"
+        required: false
+        default: "false"
 
 permissions:
   contents: write
@@ -35,6 +39,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           FORCE_RUN: ${{ github.event.inputs.force_run || 'false' }}
+          SEND_TEST: ${{ github.event.inputs.send_test || 'false' }}
         run: node monitor.mjs
 
       - name: Commit updated state.json

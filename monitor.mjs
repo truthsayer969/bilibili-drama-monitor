@@ -9,6 +9,7 @@ const TELEGRAM_BOT_TOKEN = process.env.TELEGRAM_BOT_TOKEN || "";
 const TELEGRAM_CHAT_ID = process.env.TELEGRAM_CHAT_ID || "-1005670574971";
 const CLOUDFLARE_STATUS_URL = process.env.CLOUDFLARE_STATUS_URL || "https://drama-monitor.truthsayer969.workers.dev/status";
 const FORCE_RUN = process.env.FORCE_RUN === "true";
+const SEND_TEST = process.env.SEND_TEST === "true";
 const DRY_RUN = process.env.DRY_RUN === "true";
 
 const WATCHLIST = [
@@ -210,6 +211,16 @@ async function main() {
 
   if (await isDesktopAppActive()) {
     console.log("Skipping check: PC Desktop App is currently active (automatic failover).");
+    return;
+  }
+
+  if (SEND_TEST) {
+    console.log("SEND_TEST=true: Fetching #1 latest Bilibili Donghua to send a live test photo card...");
+    const list = await fetchBilibiliMainland(4, "Donghua", false);
+    if (list[0]) {
+      await sendTelegramPhoto(list[0]);
+      console.log(`Test alert sent: ${list[0].title} (${list[0].episode})`);
+    }
     return;
   }
 
