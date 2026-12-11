@@ -1,0 +1,48 @@
+name: Bilibili Drama & Donghua Monitor
+
+on:
+  schedule:
+    # Runs every 10 minutes (unlimited free minutes on a Public repo)
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+    inputs:
+      force_run:
+        description: "Ignore PC Desktop App pause status"
+        required: false
+        default: "true"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bilibili-monitor
+  cancel-in-progress: false
+
+jobs:
+  check-bilibili:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run Bilibili monitor
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FORCE_RUN: ${{ github.event.inputs.force_run || 'false' }}
+        run: node monitor.mjs
+
+      - name: Commit updated state.json
+        run: |
+          if [ -n "$(git status --porcelain state.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add state.json
+            git commit -m "Update Bilibili monitor state [skip ci]"
+            git push
+          fi
