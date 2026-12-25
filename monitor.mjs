@@ -17,7 +17,6 @@ const DRY_RUN = process.env.DRY_RUN === "true";
 const WATCHLIST = [
   // Bilibili Mainland (bilibili.com)
   { key: "bili_st_4", title: "Bilibili Donghua", source: "bilibili_com", seasonType: 4, category: "Donghua", isMovie: false, digestMode: false },
-  { key: "bili_st_5", title: "Bilibili Dramas", source: "bilibili_com", seasonType: 5, category: "Drama", isMovie: false, digestMode: false },
   { key: "bili_st_2", title: "Bilibili Movies", source: "bilibili_com", seasonType: 2, category: "Movie", isMovie: true, digestMode: false },
 
   // Bilibili Global (bilibili.tv)
