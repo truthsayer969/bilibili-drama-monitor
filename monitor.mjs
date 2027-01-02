@@ -464,7 +464,7 @@ async function main() {
             items: newlyReleased
           });
         } else {
-          for (const item of newlyReleased.slice(0, 5)) {
+          for (const item of newlyReleased.slice(0, 15)) {
             await sendTelegramPhoto(item);
             await new Promise(r => setTimeout(r, 350));
           }
